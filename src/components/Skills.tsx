@@ -1,39 +1,44 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Code, Database, Layout, Server, Terminal, Wrench } from "lucide-react";
+import { Code, Database, Layout, Server, Terminal, Wrench, Smartphone, Brain } from "lucide-react";
 
 export default function Skills() {
   const skillCategories = [
     {
-      title: "Frontend",
-      icon: <Layout className="text-teal-500" size={24} />,
-      skills: ["Next.js", "React", "Tailwind CSS", "TypeScript", "Redux", "HTML5", "CSS3"],
+      title: "Programming Languages",
+      icon: <Code className="text-accent" size={24} />,
+      skills: ["Dart", "JavaScript", "Python", "C++", "C"],
     },
     {
-      title: "Backend",
-      icon: <Server className="text-teal-500" size={24} />,
-      skills: ["NestJS", "Node.js", "Express.js", "Python Django", "Laravel", "REST APIs", "GraphQL"],
+      title: "Frontend Development",
+      icon: <Layout className="text-accent" size={24} />,
+      skills: ["React.js", "Next.js", "JavaScript", "Tailwind CSS", "HTML5", "CSS3", "Flutter", "Dart"],
     },
     {
-      title: "Mobile",
-      icon: <Code className="text-teal-500" size={24} />,
-      skills: ["Flutter", "Dart", "iOS", "Android", "App Store & Play Store Deployment"],
+      title: "Mobile Application Development",
+      icon: <Smartphone className="text-accent" size={24} />,
+      skills: ["Cross-Platform Mobile Applications", "Flutter Architecture", "State Management", "Firebase Integration", "Push Notifications", "App Deployment & Publishing"],
     },
     {
-      title: "E-Commerce & CMS",
-      icon: <Wrench className="text-teal-500" size={24} />,
-      skills: ["WooCommerce", "Shopify", "Magento", "WordPress", "Custom Plugin Development"],
+      title: "Database Management",
+      icon: <Database className="text-accent" size={24} />,
+      skills: ["MySQL", "PostgreSQL", "MongoDB", "Firebase Firestore", "Supabase", "Database Design", "Data Modeling"],
     },
     {
-      title: "Databases & DevOps",
-      icon: <Database className="text-teal-500" size={24} />,
-      skills: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "AWS", "Docker", "CI/CD", "GitHub Actions"],
+      title: "Development Tools & Workflow",
+      icon: <Wrench className="text-accent" size={24} />,
+      skills: ["Git & GitHub", "Agile Scrum", "Technical Documentation"],
     },
     {
-      title: "Methodology",
-      icon: <Terminal className="text-teal-500" size={24} />,
-      skills: ["Agile Scrum", "System Architecture", "Scalable Design Patterns", "Secure Protocols", "Database Design", "ERP Consulting"],
+      title: "Software Engineering Fundamentals",
+      icon: <Terminal className="text-accent" size={24} />,
+      skills: ["Object-Oriented Programming (OOP)", "System Design Fundamentals", "Software Architecture", "Problem Solving", "Clean Code Principles", "Design Patterns"],
+    },
+    {
+      title: "AI & Productivity Tools",
+      icon: <Brain className="text-accent" size={24} />,
+      skills: ["Antigravity", "Claude", "Cursor", "Codex", "Context Engineering", "GitHub Copilot", "AI-Assisted Development", "Rapid Prototyping", "Product Validation", "Automation Workflows"],
     },
   ];
 
@@ -54,13 +59,13 @@ export default function Skills() {
 
   return (
     <section id="skills" className="py-24 px-6 md:px-12">
-      <div className="container mx-auto max-w-5xl">
+      <div className="container mx-auto max-w-6xl">
         <div className="mb-16">
-          <div className="flex items-center gap-3 mb-2">
-            <span className="text-teal-500 font-mono text-sm">03.</span>
-            <h2 className="text-3xl md:text-5xl font-bold text-white uppercase tracking-tighter">Skills & Expertise</h2>
+          <div className="flex items-baseline gap-3 mb-2">
+            <span className="text-accent font-mono text-sm">03.</span>
+            <h2 className="text-3xl md:text-5xl font-bold text-slate-900 uppercase tracking-tighter">Skills & Expertise</h2>
           </div>
-          <div className="w-20 h-1 bg-teal-500 rounded-full"></div>
+          <div className="w-20 h-1 bg-accent rounded-full"></div>
         </div>
 
         <motion.div
@@ -74,20 +79,20 @@ export default function Skills() {
             <motion.div
               key={category.title}
               variants={itemVariants}
-              className="tech-card p-8 rounded-2xl hover:border-teal-500/50 transition-all group"
+              className="tech-card p-8 rounded-2xl hover:border-accent/40 transition-all group shadow-sm"
             >
               <div className="flex items-center gap-4 mb-8">
-                <div className="p-3 bg-teal-500/10 text-teal-500 rounded-xl group-hover:scale-110 transition-transform">
+                <div className="p-3 bg-accent/10 text-accent rounded-xl group-hover:scale-110 transition-transform">
                   {category.icon}
                 </div>
-                <h3 className="text-2xl font-bold text-white uppercase tracking-tight">{category.title}</h3>
+                <h3 className="text-2xl font-bold text-slate-900 uppercase tracking-tight">{category.title}</h3>
               </div>
 
               <div className="flex flex-wrap gap-2">
                 {category.skills.map((skill, i) => (
                   <span
                     key={i}
-                    className="px-3 py-1 bg-white/5 border border-white/10 text-slate-400 rounded-md text-sm font-mono uppercase tracking-widest hover:border-teal-500 hover:text-white transition-all cursor-default"
+                    className="px-3 py-1 bg-slate-100 border border-slate-200 text-slate-600 rounded-md text-sm font-mono uppercase tracking-widest hover:border-accent hover:text-accent transition-all cursor-default"
                   >
                     {skill}
                   </span>

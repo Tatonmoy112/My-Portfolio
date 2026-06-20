@@ -37,7 +37,7 @@ export default function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? "bg-[#121212]/90 backdrop-blur-md shadow-lg py-3 border-b border-white/5"
+          ? "bg-slate-50/90 backdrop-blur-md shadow-md py-3 border-b border-slate-200"
           : "bg-transparent py-5"
       }`}
     >
@@ -46,15 +46,15 @@ export default function Navbar() {
           href="/"
           className="flex items-center gap-4 group"
         >
-          <div className="w-16 h-16 rounded-full border-2 border-teal-500 overflow-hidden relative group-hover:scale-110 transition-transform shadow-[0_0_20px_rgba(20,184,166,0.2)] bg-[#1e1e1e] flex items-center justify-center">
+          <div className="w-12 h-12 rounded-full border-2 border-accent overflow-hidden relative group-hover:scale-110 transition-transform shadow-[0_0_20px_rgba(15,43,92,0.15)] bg-slate-100 flex items-center justify-center">
             <img 
-              src="/logo.png" 
-              alt="Solution Studio Logo" 
-              className="w-4/5 h-4/5 object-contain p-1" 
+              src="/Formal_Image.PNG" 
+              alt="Tanvir Ahmed Tonmoy Avatar" 
+              className="w-full h-full object-cover" 
             />
           </div>
-          <span className="text-xl font-bold text-white group-hover:text-teal-500 transition-colors font-mono tracking-tighter">
-            STUDIO.
+          <span className="text-xl font-bold text-slate-900 group-hover:text-accent transition-colors font-mono tracking-tighter">
+            TANVIR
           </span>
         </Link>
 
@@ -64,7 +64,7 @@ export default function Navbar() {
             <Link
               key={link.name}
               href={getLinkHref(link.href)}
-              className="text-slate-300 hover:text-white transition-colors text-sm font-medium tracking-wide"
+              className="text-slate-600 hover:text-accent transition-colors text-sm font-medium tracking-wide"
             >
               {link.name}
             </Link>
@@ -73,7 +73,7 @@ export default function Navbar() {
 
         {/* Mobile Toggle */}
         <button
-          className="md:hidden text-slate-300 hover:text-white"
+          className="md:hidden text-slate-600 hover:text-accent"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
         >
           {mobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
@@ -87,14 +87,14 @@ export default function Navbar() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="absolute top-full left-0 w-full bg-[#121212]/95 backdrop-blur-xl border-b border-white/5 py-8 flex flex-col items-center gap-6 md:hidden shadow-2xl"
+            className="absolute top-full left-0 w-full bg-slate-50/95 backdrop-blur-xl border-b border-slate-200 py-8 flex flex-col items-center gap-6 md:hidden shadow-lg"
           >
             {navLinks.map((link) => (
               <Link
                 key={link.name}
                 href={getLinkHref(link.href)}
                 onClick={() => setMobileMenuOpen(false)}
-                className="text-slate-300 hover:text-white text-lg font-medium w-full text-center py-2"
+                className="text-slate-600 hover:text-accent text-lg font-medium w-full text-center py-2"
               >
                 {link.name}
               </Link>

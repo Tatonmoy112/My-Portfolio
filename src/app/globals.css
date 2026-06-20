@@ -3,16 +3,19 @@
 @theme {
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  
+  --color-accent: #0f2b5c;
+  --color-accent-hover: #1e40af;
 }
 
 @layer base {
   :root {
-    --background: #121212;
-    --foreground: #ffffff;
-    --accent: #14b8a6; /* Vibrant Teal */
-    --accent-hover: #0d9488;
-    --muted: #1e1e1e;
-    --border: rgba(255, 255, 255, 0.05);
+    --background: #f8fafc;
+    --foreground: #0f172a;
+    --accent: #0f2b5c;
+    --accent-hover: #1e40af;
+    --muted: #f1f5f9;
+    --border: rgba(15, 23, 42, 0.08);
   }
 
   html {
@@ -27,9 +30,9 @@
     -moz-osx-font-smoothing: grayscale;
     min-height: 100vh;
     position: relative;
-    /* Tech Plexus Pattern Background */
+    /* Tech Plexus Pattern Background - subtle slate dots on light background */
     background-image: 
-      radial-gradient(circle at 2px 2px, rgba(255, 255, 255, 0.03) 1px, transparent 0);
+      radial-gradient(circle at 2px 2px, rgba(15, 23, 42, 0.035) 1px, transparent 0);
     background-size: 40px 40px;
   }
 
@@ -38,10 +41,10 @@
     width: 6px;
   }
   ::-webkit-scrollbar-track {
-    background: #121212;
+    background: var(--background);
   }
   ::-webkit-scrollbar-thumb {
-    background: #333;
+    background: #cbd5e1;
     border-radius: 10px;
   }
   ::-webkit-scrollbar-thumb:hover {
@@ -57,27 +60,27 @@
   }
 
   .tech-card {
-    background: rgba(255, 255, 255, 0.02);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    background: rgba(15, 23, 42, 0.015);
+    border: 1px solid rgba(15, 23, 42, 0.06);
     transition: all 0.3s ease;
   }
 
   .tech-card:hover {
-    background: rgba(255, 255, 255, 0.04);
+    background: rgba(15, 23, 42, 0.03);
     border-color: var(--accent);
-    box-shadow: 0 0 30px rgba(20, 184, 166, 0.1);
+    box-shadow: 0 10px 30px rgba(15, 43, 92, 0.06);
   }
 
   .glass-card {
-    background: rgba(30, 30, 30, 0.6);
+    background: rgba(248, 250, 252, 0.85);
     backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(15, 23, 42, 0.06);
     transition: all 0.3s ease;
   }
 
   .glass-card:hover {
     border-color: var(--accent);
-    box-shadow: 0 0 20px rgba(20, 184, 166, 0.1);
+    box-shadow: 0 10px 20px rgba(15, 43, 92, 0.06);
   }
 
   .section-number {

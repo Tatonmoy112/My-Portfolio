@@ -10,96 +10,99 @@ export default function About() {
         <div className="flex gap-12">
           {/* Vertical Decoration */}
           <div className="hidden lg:flex flex-col items-center justify-start pt-4 shrink-0">
-            <span className="text-vertical text-7xl font-black text-white/5 uppercase select-none tracking-tighter">
-              STUDIO
+            <span className="text-vertical text-7xl font-black text-slate-200/50 uppercase select-none tracking-tighter">
+              TANVIR
             </span>
-            <div className="w-px h-32 bg-white/5 mt-4"></div>
+            <div className="w-px h-32 bg-slate-200 mt-4"></div>
           </div>
 
           <div className="flex-1">
             <div className="mb-16">
-              <div className="flex items-center gap-3 mb-2">
-                <span className="text-teal-500 font-mono text-sm">01.</span>
-                <h2 className="text-3xl md:text-5xl font-bold text-white uppercase tracking-tighter">
-                  About Us
+              <div className="flex items-baseline gap-3 mb-2">
+                <span className="text-accent font-mono text-sm">01.</span>
+                <h2 className="text-3xl md:text-5xl font-bold text-slate-900 uppercase tracking-tighter">
+                  About Me
                 </h2>
               </div>
-              <div className="w-20 h-1 bg-teal-500 rounded-full"></div>
+              <div className="w-20 h-1 bg-accent rounded-full"></div>
             </div>
 
             <div className="grid md:grid-cols-2 gap-12 items-start">
               <div>
-                <p className="text-slate-300 text-xl leading-relaxed mb-6 font-semibold">
-                  Solution Studio is a premier software engineering agency delivering web, mobile, and custom software solutions for enterprises and startups worldwide.
+                <p className="text-slate-800 text-xl leading-relaxed mb-6 font-semibold">
+                  Software Engineer specializing in full-stack web and mobile application development with experience delivering enterprise software, corporate platforms, ERP systems, and cross-platform mobile applications.
                 </p>
-                <p className="text-slate-400 text-lg leading-relaxed">
-                  We craft scalable, high-performance applications built on clean architecture and intuitive design. Every product we ship meets enterprise-grade standards — fully responsive, performance-optimized, and security-hardened from day one.
+                <p className="text-slate-600 text-lg leading-relaxed mb-6">
+                  Experienced in building scalable solutions using Flutter, Next.js, NestJS, Node.js, Firebase, PostgreSQL, and modern web technologies. Contributed to enterprise products across manufacturing, pharmaceuticals, textiles, and corporate sectors, helping organizations improve operational efficiency through technology.
+                </p>
+                <p className="text-slate-600 text-lg leading-relaxed">
+                  Passionate about software architecture, product development, automation, and transforming business requirements into reliable, production-ready software solutions.
                 </p>
               </div>
 
               <div className="space-y-6">
-                <div className="tech-card p-6 rounded-xl flex gap-4 items-start hover:border-teal-500/50 transition-all">
-                  <div className="p-3 bg-teal-500/10 text-teal-500 rounded-lg">
+                <div className="tech-card p-6 rounded-xl flex gap-4 items-start hover:border-accent/40 transition-all shadow-sm">
+                  <div className="p-3 bg-accent/10 text-accent rounded-lg">
                     <Award size={24} />
                   </div>
                   <div className="w-full">
-                    <h3 className="text-xl font-bold text-white mb-4 uppercase tracking-wider">
-                      Our Journey
+                    <h3 className="text-xl font-bold text-slate-900 mb-4 uppercase tracking-wider">
+                      Education
                     </h3>
 
                     <div className="space-y-8">
-                      <div className="relative pl-6 border-l border-white/10">
-                        <div className="absolute w-2.5 h-2.5 bg-teal-500/30 rounded-full -left-[5.5px] top-1.5 ring-4 ring-[#121212]"></div>
-                        <p className="text-slate-400 font-bold">
-                          Global Enterprise Scaling
+                      <div className="relative pl-6 border-l border-slate-200">
+                        <div className="absolute w-2.5 h-2.5 bg-accent rounded-full -left-[5.5px] top-1.5 ring-4 ring-slate-50"></div>
+                        <p className="text-slate-800 font-bold">
+                          B.Sc. in Information Technology & Management (ITM)
                         </p>
-                        <p className="text-teal-500/50 text-sm font-medium mt-1">
-                          Roadmap Goal • 2027
+                        <p className="text-accent/80 text-sm font-medium mt-1">
+                          Daffodil International University • Graduated 2026
                         </p>
                         <p className="text-slate-500 text-xs mt-1 uppercase tracking-wider">
-                          Future Expansion Phase
+                          Dhaka, Bangladesh
                         </p>
                       </div>
 
-                      <div className="relative pl-6 border-l border-white/10">
-                        <div className="absolute w-2.5 h-2.5 bg-teal-500/50 rounded-full -left-[5.5px] top-1.5 ring-4 ring-[#121212]"></div>
-                        <p className="text-slate-300 font-bold">
-                          ERP & E-Commerce Rollouts
+                      <div className="relative pl-6 border-l border-slate-200">
+                        <div className="absolute w-2.5 h-2.5 bg-accent/60 rounded-full -left-[5.5px] top-1.5 ring-4 ring-slate-50"></div>
+                        <p className="text-slate-700 font-bold">
+                          Higher Secondary School Certificate (HSC)
                         </p>
-                        <p className="text-teal-500/60 text-sm font-medium mt-1">
-                          Active Phase • 2026
+                        <p className="text-accent/60 text-sm font-medium mt-1">
+                          Milestone College • 2021
                         </p>
                         <p className="text-slate-500 text-xs mt-1 uppercase tracking-wider">
-                          Upcoming Deployments
+                          GPA 5.00 · Science Group
                         </p>
                       </div>
 
-                      <div className="relative pl-6 border-l border-white/10">
-                        <div className="absolute w-2.5 h-2.5 bg-teal-500 rounded-full -left-[5.5px] top-1.5 ring-4 ring-[#121212]"></div>
-                        <p className="text-slate-200 font-bold">
-                          Agency Foundation
+                      <div className="relative pl-6 border-l border-slate-200">
+                        <div className="absolute w-2.5 h-2.5 bg-accent/40 rounded-full -left-[5.5px] top-1.5 ring-4 ring-slate-50"></div>
+                        <p className="text-slate-600 font-bold">
+                          Secondary School Certificate (SSC)
                         </p>
-                        <p className="text-teal-500/80 text-sm font-medium mt-1">
-                          Solution Studio Launch • 2026
+                        <p className="text-accent/40 text-sm font-medium mt-1">
+                          Milestone College • 2019
                         </p>
                         <p className="text-slate-500 text-xs mt-1 uppercase tracking-wider">
-                          Dhaka, Bangladesh & Remote
+                          GPA 4.72 · Science Group
                         </p>
                       </div>
                     </div>
                   </div>
                 </div>
 
-                <div className="tech-card p-6 rounded-xl flex gap-4 items-start hover:border-teal-500/50 transition-all">
-                  <div className="p-3 bg-teal-500/10 text-teal-500 rounded-lg">
+                <div className="tech-card p-6 rounded-xl flex gap-4 items-start hover:border-accent/40 transition-all shadow-sm">
+                  <div className="p-3 bg-accent/10 text-accent rounded-lg">
                     <Code2 size={24} />
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold text-white mb-2 uppercase tracking-wider">
-                      Our Approach
+                    <h3 className="text-xl font-bold text-slate-900 mb-2 uppercase tracking-wider">
+                      Development Approach
                     </h3>
-                    <p className="text-slate-400 text-sm leading-relaxed">
-                      We combine cutting-edge tech stacks, agile methodologies, and scalable system architectures to deliver products that drive growth, reduce operational friction, and elevate user experience.
+                    <p className="text-slate-600 text-sm leading-relaxed">
+                      I combine responsive layouts, modular code structures, and efficient database designs to deliver fast, secure applications. Focused on continuous growth, I leverage Git-driven collaboration and standard design patterns to build projects that elevate overall user experience.
                     </p>
                   </div>
                 </div>

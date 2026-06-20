@@ -1,13 +1,13 @@
-# 🪐 Solution Studio
+# 🪐 Tanvir Ahmed Tonmoy
 
-> **Enterprise Software Engineering & Custom ERP Architectures**
-> Scaling businesses through premium web platforms, cross-platform mobile apps, and robust backend integrations.
+> **Junior Software Engineer & Full Stack Developer**
+> Building scalable web & mobile applications, robust ERP workflows, and cross-platform mobile apps.
 
 ---
 
 ## 🌐 Overview
 
-This is the official corporate showcase and portfolio site for **Solution Studio**. Built using a state-of-the-art Next.js architecture, Tailwind CSS, and Framer Motion, it presents the agency's core services, advanced technology stack, active client timelines, and case study portfolio in a high-fidelity, high-contrast visual system.
+This is the official personal portfolio website for **Tanvir Ahmed Tonmoy**. Built using Next.js, Tailwind CSS, and Framer Motion, it showcases projects, skills, experience, and contact information.
 
 ---
 
@@ -28,7 +28,7 @@ This is the official corporate showcase and portfolio site for **Solution Studio
 ├── public/                     # High-fidelity static assets (brochures, logos, screenshots)
 │   ├── projects/               # Client project presentation mockups
 │   ├── logo.png                # Corporate brand logo
-│   └── solution-studio-brochure.pdf  # Solution Studio PDF brochure
+│   └── tanvir-ahmed-tonmoy-cv.pdf  # Tanvir Ahmed Tonmoy PDF CV
 ├── src/
 │   ├── app/                    # Next.js App Router (Layouts & Pages)
 │   │   ├── page.tsx            # Main Interactive B2B Corporate Showcase
@@ -80,4 +80,4 @@ npm run build
 ---
 
 ## 🛡️ License & Privacy
-All code, assets, and project data are proprietary intellectual property of **Solution Studio**. Distribution, cloning, or public hosting of these case studies is strictly restricted.
+All code, assets, and project data are proprietary intellectual property of **Tanvir Ahmed Tonmoy**. Distribution, cloning, or public hosting of these case studies is strictly restricted.
