@@ -11,9 +11,11 @@ export default function Hero() {
       id="home"
       className="min-h-screen flex items-center justify-center pt-32 md:pt-20 pb-12 px-6 md:px-12 relative overflow-hidden"
     >
-      {/* Vertical Decorative Name Watermark */}
-      <div className="absolute -right-12 top-1/2 -translate-y-1/2 hidden xl:block select-none pointer-events-none">
-        <span className="text-vertical text-[12rem] font-black text-slate-200/40 uppercase tracking-tighter">TANVIR</span>
+      {/* Vertical Decorative Name (Right) */}
+      <div className="absolute right-8 bottom-[390px] hidden lg:flex flex-col items-center select-none pointer-events-none z-10">
+        <span className="text-vertical text-5xl font-black text-slate-200/50 uppercase tracking-tighter">
+          AHMED TONMOY
+        </span>
       </div>
 
       <div className="container mx-auto max-w-5xl z-10 grid md:grid-cols-2 gap-12 items-center">
@@ -47,6 +49,14 @@ export default function Hero() {
               className="px-8 py-4 bg-accent hover:bg-accent-hover text-white font-black uppercase tracking-widest transition-all hover:translate-x-2 shadow-[0_4px_20px_rgba(15,43,92,0.15)]"
             >
               View Projects
+            </a>
+            <a
+              href="/CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-8 py-4 border-2 border-accent text-accent hover:bg-accent hover:text-white font-black uppercase tracking-widest transition-all hover:translate-x-2 shadow-[0_4px_20px_rgba(15,43,92,0.05)]"
+            >
+              Get CV
             </a>
           </div>
 
